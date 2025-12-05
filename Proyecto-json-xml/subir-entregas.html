@@ -1,0 +1,57 @@
+<!-- subir-entregas.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Subir Entregas</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header id="contenedor-barra-navegacion-superior"></header>
+  
+  <main class="contenedor">
+    <div class="tarjeta entregas">
+      <h1>📤 Subir entregas</h1>
+      <form id="formularioSubir" novalidate>
+        <div class="grupo-formulario">
+          <label for="entrega-fase">Fase</label>
+          <select id="entrega-fase" required>
+            <option value="">-- Selecciona fase --</option>
+            <option value="Propuesta">Propuesta</option>
+            <option value="Desarrollo">Desarrollo</option>
+            <option value="Borrador">Borrador</option>
+            <option value="Final">Final</option>
+          </select>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="entrega-descripcion">Descripción</label>
+          <textarea id="entrega-descripcion" placeholder="Describe tu entrega..." required></textarea>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="entrega-archivo">Seleccionar archivo</label>
+          <input id="entrega-archivo" type="file" accept=".pdf,.doc,.docx,.zip,.rar" required>
+          <small>Formatos permitidos: PDF, Word (DOC/DOCX), ZIP, RAR (Máx. 10MB)</small>
+        </div>
+        
+        <p class="alertas" id="entrega-alerta"></p>
+        <button class="boton primario" type="submit">Subir entrega</button>
+      </form>
+
+      <div class="tarjeta">
+        <h3>📚 Historial de entregas</h3>
+        <div id="mis-entregas" class="historial-entregas"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/principal.js"></script>
+  <script src="js/navegacion.js"></script>
+  <script src="js/renderizador.js"></script>
+  <script src="js/autenticacion.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/validaciones.js"></script>
+</body>
+</html>

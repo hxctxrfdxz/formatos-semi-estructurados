@@ -1,0 +1,44 @@
+<!-- asignar-tutor.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Asignar Tutor</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header id="contenedor-barra-navegacion-superior"></header>
+  
+  <main class="contenedor">
+    <div class="tarjeta">
+      <h1>Asignar Tutor</h1>
+      <form id="formularioAsignar" novalidate>
+        <div class="grupo-formulario">
+          <label for="asig-estudiante">Estudiante</label>
+          <select id="asig-estudiante" required>
+            <option value="">-- Selecciona estudiante --</option>
+          </select>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="asig-tutor">Tutor</label>
+          <select id="asig-tutor" required>
+            <option value="">-- Selecciona tutor --</option>
+          </select>
+        </div>
+        
+        <p class="alertas" id="asig-alerta"></p>
+        <button class="boton primario" type="submit">Asignar</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/principal.js"></script>
+  <script src="js/navegacion.js"></script>
+  <script src="js/renderizador.js"></script>
+  <script src="js/autenticacion.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/validaciones.js"></script>
+</body>
+</html>

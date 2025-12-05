@@ -1,0 +1,53 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ULEAM - Inicio</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="pagina-login">
+  <header id="contenedor-barra-navegacion-superior"></header>
+
+  <main>
+    <div class="tarjeta-formulario registro-login">
+      <h1>Iniciar sesión</h1>
+      <form id="formularioLogin" novalidate>
+        <div class="seccion-logo">
+          <img src="images/logo_uleam.png" alt="logo ULEAM" class="logo">
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="login-identificador">Usuario o correo</label>
+          <input id="login-identificador" type="text" required>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="login-contraseña">Contraseña</label>
+          <input id="login-contraseña" type="password" required>
+        </div>
+        
+        <div class="grupo-formulario seleccion-rol">
+          <label><input type="radio" name="rol" value="estudiante"> Estudiante</label>
+          <label><input type="radio" name="rol" value="tutor"> Tutor</label>
+          <label><input type="radio" name="rol" value="administrador"> Administrador</label>
+        </div>
+        
+        <p class="alertas" id="login-alerta"></p>
+        <button class="boton primario" type="submit">Iniciar sesión</button>
+      </form>
+
+      <p style="text-align:center;margin-top:12px">
+        ¿No tienes cuenta? <a href="registro-usuario.html">Registrarse</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="js/principal.js"></script>
+  <script src="js/navegacion.js"></script>
+  <script src="js/autenticacion.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/validaciones.js"></script>
+</body>
+</html>

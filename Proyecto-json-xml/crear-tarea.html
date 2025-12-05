@@ -1,0 +1,63 @@
+<!-- crear-tarea.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Crear Tarea</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header id="contenedor-barra-navegacion-superior"></header>
+  
+  <main class="contenedor">
+    <div class="tarjeta">
+      <h1>📝 Crear Nueva Tarea</h1>
+      <p>Asigna una tarea a todos tus estudiantes con fecha límite.</p>
+      
+      <form id="formularioCrearTarea" novalidate>
+        <div class="grupo-formulario">
+          <label for="tarea-titulo">Título de la tarea</label>
+          <input id="tarea-titulo" type="text" placeholder="Ej: Avance del capítulo 2" required>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="tarea-descripcion">Descripción</label>
+          <textarea id="tarea-descripcion" rows="4" placeholder="Describe los requisitos de la tarea..." required></textarea>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="tarea-fase">Fase</label>
+          <select id="tarea-fase" required>
+            <option value="">-- Selecciona fase --</option>
+            <option value="Propuesta">Propuesta</option>
+            <option value="Desarrollo">Desarrollo</option>
+            <option value="Borrador">Borrador</option>
+            <option value="Final">Final</option>
+          </select>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="tarea-fechaLimite">Fecha límite</label>
+          <input id="tarea-fechaLimite" type="date" required>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="tarea-hora">Hora límite</label>
+          <input id="tarea-hora" type="time" required>
+        </div>
+        
+        <p class="alertas" id="tarea-alerta"></p>
+        <button class="boton primario" type="submit">Crear Tarea</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/principal.js"></script>
+  <script src="js/navegacion.js"></script>
+  <script src="js/renderizador.js"></script>
+  <script src="js/autenticacion.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/validaciones.js"></script>
+</body>
+</html>

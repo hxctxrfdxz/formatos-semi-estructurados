@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Administración de Datos - ULEAM Tutorías</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/admin-datos.css">
+</head>
+<body>
+  <header id="contenedor-barra-navegacion-superior"></header>
+  
+  <main class="data-admin-container">
+    <div class="tarjeta">
+      <h1>📊 Administración de Datos</h1>
+      <p>Gestiona los formatos de datos, exportaciones, importaciones y backups del sistema.</p>
+    </div>
+    
+    <!-- Vue.js Application Container -->
+    <div id="app">
+      <format-manager></format-manager>
+    </div>
+    
+    <div class="format-section">
+      <h2>📈 Estadísticas del Sistema</h2>
+      <div class="stats-grid" id="system-stats">
+        <p>Cargando estadísticas...</p>
+      </div>
+    </div>
+    
+    <div class="format-section">
+      <h2>💾 Backups</h2>
+      <div class="backup-list" id="backup-list">
+        <p>Cargando backups...</p>
+      </div>
+      <button id="create-backup-btn" class="boton primario">
+        🗂️ Crear Backup Manual
+      </button>
+      <p class="help-text">Los backups se crean automáticamente al importar datos.</p>
+    </div>
+    
+    <div class="format-section">
+      <h2>🔍 Validación de Datos</h2>
+      <div id="validation-results">
+        <p>Haz clic en el botón para validar los datos del sistema.</p>
+      </div>
+      <button id="validate-data-btn" class="boton primario">
+        ✅ Validar Todos los Datos
+      </button>
+    </div>
+  </main>
+
+  <!-- Vue.js 3 -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  
+  <!-- Scripts del sistema -->
+  <script src="js/principal.js"></script>
+  <script src="js/navegacion.js"></script>
+  <script src="js/autenticacion.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="config/formats.js"></script>
+  <script src="config/data-schemas.js"></script>
+  <script src="js/admin-datos.js"></script>
+</body>
+</html>

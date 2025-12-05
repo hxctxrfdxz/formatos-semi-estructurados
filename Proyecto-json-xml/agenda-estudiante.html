@@ -1,0 +1,52 @@
+<!-- agenda-estudiante.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Solicitar Tutoría</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header id="contenedor-barra-navegacion-superior"></header>
+  
+  <main class="contenedor tutoria-solicitar">
+    <div class="tarjeta">
+      <h1>📅 Solicitar tutoría</h1>
+      <form id="formularioSolicitarTutoria" novalidate>
+        <div class="grupo-formulario">
+          <label for="sol-titulo">Asunto</label>
+          <input id="sol-titulo" type="text" placeholder="Ej: Dudas sobre el capítulo 3" required>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="sol-fecha">Fecha preferida</label>
+          <input id="sol-fecha" type="date" required>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="sol-hora">Hora preferida</label>
+          <input id="sol-hora" type="time" required>
+        </div>
+        
+        <p class="alertas" id="sol-alerta"></p>
+        <button class="boton primario" type="submit">Solicitar Tutoría</button>
+      </form>
+    </div>
+
+    <div class="tarjeta">
+      <h2>Mis Solicitudes de Tutoría</h2>
+      <div id="mis-solicitudes" class="lista-tutorias">
+        <p>No hay solicitudes.</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/principal.js"></script>
+  <script src="js/navegacion.js"></script>
+  <script src="js/renderizador.js"></script>
+  <script src="js/autenticacion.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/validaciones.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!-- registrar-tema.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Registrar Tema</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header id="contenedor-barra-navegacion-superior"></header>
+  
+  <main class="contenedor">
+    <div class="tarjeta">
+      <h1>Registrar Tema</h1>
+      <form id="formularioTema" novalidate>
+        <div class="grupo-formulario">
+          <label for="tema-estudiante">Estudiante</label>
+          <select id="tema-estudiante" required>
+            <option value="">-- Selecciona un estudiante --</option>
+          </select>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="tema-titulo">Título</label>
+          <input id="tema-titulo" type="text" required>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="tema-descripcion">Descripción</label>
+          <textarea id="tema-descripcion" required></textarea>
+        </div>
+        
+        <p class="alertas" id="tema-alerta"></p>
+        <button class="boton primario" type="submit">Registrar Tema</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/principal.js"></script>
+  <script src="js/navegacion.js"></script>
+  <script src="js/renderizador.js"></script>
+  <script src="js/autenticacion.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/validaciones.js"></script>
+</body>
+</html>

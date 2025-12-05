@@ -1,0 +1,63 @@
+<!-- registro-usuario.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Registro de usuario - ULEAM</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header id="contenedor-barra-navegacion-superior"></header>
+
+  <main>
+    <div class="tarjeta-formulario registro-usuario">
+      <h1>Registrar usuario (solo administrador)</h1>
+      <form id="formulario-registro" novalidate>
+        <div class="grupo-formulario">
+          <label for="reg-nombre">Nombre completo</label>
+          <input id="reg-nombre" type="text" required>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="reg-correo">Correo (usuario)</label>
+          <input id="reg-correo" type="email" required>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="reg-contraseña">Contraseña</label>
+          <input id="reg-contraseña" type="password" minlength="6" required>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="reg-rol">Rol</label>
+          <select id="reg-rol" required>
+            <option value="">-- Selecciona --</option>
+            <option value="estudiante">Estudiante</option>
+            <option value="tutor">Tutor</option>
+            <option value="administrador">Administrador</option>
+          </select>
+        </div>
+        
+        <div class="grupo-formulario">
+          <label for="verificacion-admin">Contraseña administrador (autoriza el registro)</label>
+          <input id="verificacion-admin" type="password" required>
+        </div>
+        
+        <p class="alertas" id="reg-alerta-pagina"></p>
+        <button class="boton primario" type="submit">Registrar usuario</button>
+      </form>
+      
+      <p style="text-align:center;margin-top:12px">
+        <a href="index.html">Volver al inicio</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="js/principal.js"></script>
+  <script src="js/navegacion.js"></script>
+  <script src="js/autenticacion.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/validaciones.js"></script>
+</body>
+</html>
